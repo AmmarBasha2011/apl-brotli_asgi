@@ -1,0 +1,20 @@
+{
+  "name": "brotli_asgi",
+  "package": "brotli-asgi",
+  "version": "1.0.0",
+  "title": "مكتبة brotli_asgi — مكتبة brotli_asgi للغة APL للغة APL",
+  "description": "مكتبة brotli_asgi للغة APL. كلمات عربية للغة APL تلف حزمة brotli_asgi.",
+  "entry": "brotli_asgi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "brotli-asgi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "brotli_asgi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-brotli_asgi"
+}
